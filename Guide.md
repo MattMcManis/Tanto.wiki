@@ -22,8 +22,6 @@
 
 ## Modify
 
-Alter the Episode Name.
-
 ### Remove
 
 #### Remove Characters
@@ -41,6 +39,8 @@ Before: `Example - 01 - The Episode Name [012345].mp4`
 
 After: `Example - 01 - The Episode Name.mp4`
 
+&nbsp;
+
 ### Replace
 
 #### Replace Characters
@@ -52,6 +52,7 @@ Replace whole words, but not parts of words. Such as entering `test` will replac
 #### Replace Spaces
 Replace all spaces with character(s) entered.
 
+&nbsp;
 
 ## Filters
 
@@ -108,7 +109,7 @@ Before: `Example - 01 - The - Episode-Name.mp4`
 
 After: `Example 01 The Episode-Name`
 
-
+&nbsp;
 
 ### Remove
 
@@ -119,6 +120,11 @@ Removes non-standard and leftover episode numbering, such as `01`, `001`, `E01`,
 Before: `Example S01E01 01 The Episode Name.mp4`
 
 After: `Example S01E01 The Episode Name.mp4`
+
+
+#### Year
+
+Removes year in parentheses (2018). 
 
 
 #### Spacing - Period, Underscore, Dash

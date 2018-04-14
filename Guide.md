@@ -72,7 +72,7 @@ Will fill in the Year textbox automatically if detected.
 
 `Example - (2018) - S01E01 - The Episode Name.mp4`
 
-Season: `2018`
+Year: `2018`
 
 #### Auto Season
 

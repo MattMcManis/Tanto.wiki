@@ -1,3 +1,4 @@
+- [File Name](#file-name)
 - [Modify](#modify)
   * [Remove](#remove)
     * [Characters](#remove-characters)
@@ -19,6 +20,10 @@
     * [Episode Numbering](#episode-numbering)
     * [Spacing](#spacing---period-underscore-dash)
     * [Dashes Between Words](#dashes-between-words)
+
+## File Name
+
+Properties entered into these textboxes will override the original file names.
 
 ## Modify
 

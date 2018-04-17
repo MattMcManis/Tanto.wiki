@@ -9,10 +9,11 @@
     * [Words](#replace-words)
     * [Spaces](#replace-spaces)
 - [Filters](#filters)
-  * [Keep](#keep)
+  * [Detect](#detect)
     * [Auto Title](#auto-title)
     * [Auto Year](#auto-year)
     * [Auto Season](#auto-season)
+  * [Keep](#keep)
     * [Episode Name](#episode-name)
     * [Title Case](#title-case)
     * [Hyphens](#hyphens)
@@ -61,7 +62,7 @@ Replace all spaces with character(s) entered.
 
 ## Filters
 
-### Keep
+### Detect
 
 #### Auto Title
 
@@ -87,6 +88,7 @@ Will fill in the Seaon textbox automatically if Number is detected.
 
 Season: `1`
 
+### Keep
 
 #### Episode Name
 

@@ -24,13 +24,24 @@ File Name: `Example.Title.(2010).01.The.Episode.Name.(1080p).[x265]`
 Keep: `Example Title`  
 Remove: `The Episode Name (1080p) [x265]`  
 
-
 ### Extract Episode Name
 `Example Title The Episode Name (1080p) [x265]`
 
 Remove: `Example Title`  
 Remove: `(1080p) [x265]`  
 Keep: `The Episode Name`  
+
+&nbsp;
+
+## Remove & Replace Filters
+
+### Applied to Extracted Episode Names
+
+Replace: `The` with `Test`  
+Remove: `Name`  
+
+Original: `The Episode Name`  
+New: `Test Episode`  
 
 &nbsp;
 

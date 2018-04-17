@@ -1,4 +1,5 @@
 TOC
+- [Order of Operations](/MattMcManis/Tanto/wiki/Order-of-Operations)
 - [File Name](#file-name)
 - [Modify](#modify)
   * [Remove](#remove)

@@ -1,3 +1,4 @@
+TOC
 - [File Name](#file-name)
 - [Modify](#modify)
   * [Remove](#remove)
@@ -22,9 +23,13 @@
     * [Spacing](#spacing---period-underscore-dash)
     * [Dashes Between Words](#dashes-between-words)
 
+&nbsp;
+
 ## File Name
 
 Properties entered into these textboxes will override the original file names.
+
+&nbsp;
 
 ## Modify
 

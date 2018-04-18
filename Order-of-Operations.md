@@ -1,12 +1,15 @@
 TOC
-- [File Lists](#create-list-of-file-paths-and-names)
+- [File Lists](#file-lists)
 - [Extract Filters](#extract-filters)
 - [Remove & Replace Filters](#remove--replace-filters)
 - [New File Name](#create-new-file-name)
 
 &nbsp;
 
-## Create List of File Paths and Names
+## File Lists
+
+Create List of File Paths and Names
+
 File Path: `C:\Test\Example.Title.(2010).01.The.Episode.Name.(1080p).[x265].mp4`  
 File Name: `Example.Title.(2010).01.The.Episode.Name.(1080p).[x265]`
 

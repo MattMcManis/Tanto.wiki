@@ -59,7 +59,7 @@ New: `Test Episode`
 Title: `New Title`  
 Year: `2018`  
 Season: `5`  
-Separator: ` - `  
+Separator: ` - `  
 
 ### New Name
 `New Title - (2018) - S05E01 - The Episode Name.mp4`
